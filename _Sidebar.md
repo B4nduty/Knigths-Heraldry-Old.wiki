@@ -5,9 +5,7 @@
 <li><a href="Stamina">Stamina</a></li>
     <ul>
         <li><a href="Damage">Damage</a></li>
-        <details>
-            <li><a href="Weapons">Weapons</a></li>
-        </details>
+        <li><a href="Weapons">Weapons</a></li>
         <li>Ranged Weapons</li>
         <ul>
             <li><a href="Ammo">Ammo</a></li>
