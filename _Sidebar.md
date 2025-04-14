@@ -1,6 +1,6 @@
 # Table of Contents
 
-### [Home](https://github.com/B4nduty/knights-and-heraldry/wiki)
+### [Knights & Heraldry](https://github.com/B4nduty/knights-and-heraldry/wiki)
 
 <li><a href="Stamina">Stamina</a></li>
     <ul>
