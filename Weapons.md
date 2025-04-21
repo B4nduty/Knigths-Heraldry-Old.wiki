@@ -1,4 +1,5 @@
 BD: Base Damage
+
 Variants: Different versions of the same weapon. It does only change the model. All the variants can be obtained through the crafting table with the Smithing Hammer.
 
 | Weapon | BD (Slashing) | BD (Piercing) | BD (Bludgeoning) | Special Ability | Variants |
