@@ -21,3 +21,4 @@
 <li><a href="Under-Armors">Under Armors</a></li>
 <li><a href="Trinket-Armors">Trinket Armors</a></li>
 <li><a href="Change-Stats">Change Stats</a></li>
+<li><a href="Realistic-Combat">Realistic Combat</a></li>
