@@ -32,6 +32,9 @@
 | Great Bascinet | +3 | +3 | +0.1 |
 | Great Houndskul Bascinet | +3 | +3 | +0.1 |
 | Maximillian Helmet | +3 | +3 | +0.1 |
+| Chaperon | 0 | 0 | 0 |
+| Hood | 0 | 0 | 0 |
+| Jester Hood | 0 | 0 | 0 |
 
 > [!NOTE]
 > All the `Slot (Hat)` that are above `Frogmouth` can be joined with Aventail in Crafting Table and will grant +2 toughness.
@@ -57,4 +60,4 @@
 
 | Slot (Face) | Ability |
 |:-:|:-:|
-| Hood | Hides Name Tag |
+| Helmet Hood | Hides Name Tag |
