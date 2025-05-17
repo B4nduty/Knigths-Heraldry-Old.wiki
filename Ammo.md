@@ -7,7 +7,7 @@ as the arrow is stick into the body.
 for each armor piece it increase 25% the chance to deflect it.
 
 # Bodkin Tipped Arrow:
-- Ignore 10 points of armor and 5 points of toughness. But, the damage is reduced in 4 HP.
+- Ignore 10 points of armor and 5 points of toughness. But, the damage is reduced in 3 HP.
 
 # Broadhead Tipped Arrow:
 - Normal arrow, but for KH Ranged Weapons.
