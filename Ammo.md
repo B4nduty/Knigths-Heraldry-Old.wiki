@@ -3,8 +3,6 @@ This is the ammo used (and exclusively) for KH Ranged Weapons.
 # Swallowtail Tipped Arrow:
 - Causes damage whenever the entity moves for as long 
 as the arrow is stick into the body.
-- If Entities Armor is in Deflective Tag, 
-for each armor piece it increase 25% the chance to deflect it.
 
 # Bodkin Tipped Arrow:
 - Ignore 10 points of armor and 5 points of toughness. But, the damage is reduced in 3 HP.
