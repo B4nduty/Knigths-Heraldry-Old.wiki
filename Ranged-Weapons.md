@@ -17,8 +17,8 @@
     - Iron Nugget or Gravel x1
     - Paper or Grass x1
 - **Damage Type:** Bludgeoning
-- **Default Damage:** 18 HP
-- **Speed:** 2.8F
+- **Default Damage:** 21 HP
+- **Speed:** 5.9F
 - **Recharge Time:** 15 sec
 
 # HANDGONNE
@@ -28,5 +28,5 @@
     - Paper or Grass x1
 - **Damage Type:** Bludgeoning
 - **Default Damage:** 26 HP
-- **Speed:** 1.9F
+- **Speed:** 4.3F
 - **Recharge Time:** 15 sec
