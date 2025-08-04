@@ -1,5 +1,5 @@
 <div align="center">
-  <div><strong><img style="display: block; margin-left: auto; margin-right: auto;" src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdPv0GjeBCsu5fbfowlXvZdQEUJ0F7q2y18FA8JtmgBfhnIKz4KoEGGpOSWpM8gFDUiOMAcyillogQw6xg4VILnex-n_VUdbLmha7zoX4GOIEyWsmsEFzJYa-DjHFV7mX_zgT73za17GFZUR12Tv0Hp2Fg?key=yobLnIjNE4xBc_wWdvK7UA" width="512" height="256"></strong></div>
+  <div><strong><img style="display: block; margin-left: auto; margin-right: auto;" src="https://cdn.modrinth.com/data/cached_images/6d9fdd03c986b2c5d8e03dba93f2a45885a275f8.png" width="512" height="256"></strong></div>
 </div>
 
 <div align="center">
