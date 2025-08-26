@@ -11,6 +11,5 @@ as the arrow is stick into the body.
 - Normal arrow, but for KH Ranged Weapons.
 
 # Cloth Tipped Arrow:
-- If it's on fire, when land on entity, it sets in fire the entity, 
-when land on block, it will cause smoke to spread around the arrow (5 blocks)
-and all the nearby entities will get withered.
+- Right-click with a Flint and Steel in the other hand to ignite the arrow.
+- If ignited, on hit block spreads smoke in a 5 block radius that makes all the entities inside have poison and nausea. Also, it will spread fire in a 2 block radius.
