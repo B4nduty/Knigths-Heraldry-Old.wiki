@@ -5,8 +5,10 @@ The player regenerates 1 stamina every second and, like health and hunger, there
 0 Stamina will cause the player to be unable to perform blocks or attacks nor would they be able to sprint, but they can still move with slowness 2.
 
 Actions and consequences that reduce stamina:
-- Attacking. Costs 1 Stamina
-- Blocking/Parrying Attacks. Costs 2 Stamina.
-- Sprinting. Costs 2 Stamina a second.
-- Jumping. Costs 2 Stamina.
-- Staying in water. Costs 1 Stamina every 2 seconds.
+- Attacking. Costs "0.01 * totalArmorWeight" Stamina
+- Blocking. Costs "0.01 * totalArmorWeight" Stamina.
+- On Block. Costs "0.03 * totalArmorWeight" Stamina.
+- On Parry. Costs "0.025 * totalArmorWeight" Stamina.
+- Sprinting. Costs "0.04 * totalArmorWeight" Stamina a second.
+- Jumping. Costs "0.02 * totalArmorWeight" Stamina.
+- Staying in water. Costs "0.02 * totalArmorWeight" Stamina every 2 seconds.
