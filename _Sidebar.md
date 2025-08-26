@@ -13,7 +13,6 @@
 <li>Trades</li>
 <ul>
     <li><a href="Armorer">Armorer</a></li>
-    <li><a href="Cleric">Cleric</a></li>
     <li><a href="Fletcher">Fletcher</a></li>
     <li><a href="Shepherd">Shepherd</a></li>
     <li><a href="Weaponsmith">Weaponsmith</a></li>
